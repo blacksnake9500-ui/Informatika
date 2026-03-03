@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+ul {
+  list-style: none;
+}
+
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+  padding: 100px;
+}
+nav .container h1 {
+  text-align: center;
+  font-size: 60px;
+  font-weight: 500;
+}
+nav .container button {
+  padding: 10px 30px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid red;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+nav .container button:hover {
+  background-color: red;
+  color: white;
+}
+
+.s1 .container .card {
+  line-height: 40px;
+}
+.s1 .container .card h2 {
+  text-transform: capitalize;
+}
+.s1 .container .card button {
+  text-transform: capitalize;
+  padding: 5px 10px;
+  background-color: white;
+  border: 1px solid red;
+  transition: all 0.3s ease;
+  margin: 0px 15px;
+  cursor: pointer;
+}
+.s1 .container .card button:hover {
+  transform: scale(1.1);
+  background-color: red;
+  color: white;
+}
+.s1 .container .card button:focus {
+  transform: scale(1.1);
+  background-color: red;
+  color: white;
+  border: 1px solid red;
+}/*# sourceMappingURL=test2.css.map */
